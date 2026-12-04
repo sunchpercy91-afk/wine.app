@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f6f1">
+  <title>The Collection — Sobolo Lisky</title>
+  <meta name="description" content="Explore thoughtful reds, whites, rosés and sparkling wines from independent growers.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="announcement">A little more pleasure in every pour <span>·</span> Complimentary delivery on 2+ bottles</div>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo" aria-label="Sobolo Lisky home"><span class="logo-mark">SL</span><span class="logo-name">SOBOLO <i>LISKY</i><small>WINE, WELL FOUND</small></span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="shop.html" aria-current="page">The collection</a>
+        <a href="index.html#philosophy">Our philosophy</a>
+        <a href="index.html#tours">Wine tours</a>
+        <a href="index.html#journal">The journal</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cellar">
+        Cellar <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Good wine, thoughtfully found</p>
+        <h1>The collection.</h1>
+        <p class="lead">Characterful bottles from growers who have something to say. Find the one that feels like you.</p>
+        <div class="collection-note"><span>Curated with care</span><span>·</span><span>Made for sharing</span><span>·</span><span>Always a good story</span></div>
+      </div>
+    </section>
+
+    <section class="section shop-section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="chips" id="filters" aria-label="Filter wines"></div>
+          <div class="toolbar-right">
+            <input type="search" id="search" placeholder="Find a wine..." aria-label="Search wines">
+            <select id="sort" aria-label="Sort wines">
+              <option value="featured">Our selection</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </div>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="grid" id="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="logo footer-logo"><span class="logo-mark">SL</span><span class="logo-name">SOBOLO <i>LISKY</i><small>WINE, WELL FOUND</small></span></a>
+      <div class="footer-contact" aria-label="Contact Sobolo Lisky">
+        <p>Good wine. Good stories. Always enjoyed responsibly.</p>
+        <p><a href="mailto:sobolo.inc@gmail.com">sobolo.inc@gmail.com</a> <span aria-hidden="true">·</span> <a href="tel:+233552428676">+233 552 428 676</a></p>
+      </div>
+      <p class="footer-legal">&copy; <span id="year"></span> Sobolo Lisky. Must be 21+ to purchase.</p>
+    </div>
+  </footer>
+
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Cellar">
+    <div class="cart-head">
+      <div><p class="eyebrow">A good choice</p><h2>Your cellar</h2></div>
+      <button class="icon-btn" data-cart-close aria-label="Close cellar">&times;</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Subtotal</span><strong id="cart-total">GH₵0.00</strong></div>
+      <button class="btn btn-block" data-checkout>Continue to checkout <span aria-hidden="true">→</span></button>
+      <p class="cart-note">Must be 21+ to purchase. Please enjoy responsibly.</p>
+    </div>
+  </aside>
+
+  <script src="css/js/products.js"></script>
+  <script src="css/js/js/js/js/cart.js"></script>
+  <script src="css/js/js/js/shop.js"></script>
+</body>
+</html>
